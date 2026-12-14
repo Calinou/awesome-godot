@@ -42,6 +42,7 @@ See [Vivraan/godot-lang-support](https://github.com/Vivraan/godot-lang-support).
 - [Poder Solar](https://codeberg.org/antimundo/poder-solar) - Simple resource management game.
 - [Source of Mana](https://github.com/sourceofmana/sourceofmana) - 2D MMORPG inspired by SNES-era RPG aesthetics and mechanics.
 - [Unknown Horizons](https://github.com/unknown-horizons/godot-port) - Official work-in-progress reimplementation of Unknown Horizons.
+- [Veida AI Image Studio](https://github.com/Kirandai/veida-godot-image-plugin) - Editor dock plugin and verified 4-layer game art prompt presets for [Veida AI](https://veida.ai/) *(Godot 4)* _(MIT)_.
 - [Worlds Upon The Wind](https://github.com/max99x/wutw-public) - A commercial roguelite deckbuilder released as public domain.
 
 #### Godot 3
