@@ -507,4 +507,5 @@ See [Vivraan/godot-lang-support](https://github.com/Vivraan/godot-lang-support).
 - [RetroPie Godot Game Engine "Emulator"](https://github.com/hiulit/RetroPie-Godot-Game-Engine-Emulator) - A scriptmodule to install a Godot "emulator" for RetroPie.
 - [ShipThis](https://github.com/shipth-is/cli) - CLI to build and publish Godot mobile games to the App Store and Google Play.
 - [strip-to-frames.pl](https://github.com/adolson/godot-stuff/blob/master/strip-to-frames.pl) - Perl script to split a grid spritesheet image into numbered individual frame files.
+- [VFX-IR Bridge](https://github.com/yjh12351-dev/unity-to-godot-vfx-bridge) - Offline converter from Unity 2022.3 Force Text Shuriken prefabs into native, editable Godot 4 `GPUParticles3D` scenes (`.tscn` / `.gdshader`) with explicit blocking reports for unsupported features.
 - [zfoo](https://github.com/zfoo-project/zfoo) - Java game server framework for Godot, including GDScript serialization and deserialization.
