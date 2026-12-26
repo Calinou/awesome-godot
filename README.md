@@ -175,6 +175,7 @@ See [Vivraan/godot-lang-support](https://github.com/Vivraan/godot-lang-support).
 - [Kaleidoscope](https://github.com/Elesh-Norn/kaleidoscope) - A demo for interactive shaders in Godot.
 - [OpenRPG](https://github.com/GDquest/godot-open-rpg) - JRPG-style game demo and template.
 - [PlaneShooter](https://github.com/sarooptech/PlaneShooter) - A 2D demo game to learn Godot 4.
+- [Sprite Pivot Practice](https://github.com/mkhaytman87/sprite-pivot-practice) - An interactive demo of how per-frame pivots keep a sprite’s feet planted.
 - [TPS Demo](https://github.com/godotengine/tps-demo) - Official Godot third person shooter (TPS) demo with high quality graphics.
 - [voxelgame](https://github.com/Zylann/voxelgame) - Minecraft-like voxel terrain demo, utilising the godot_voxel module.
 
